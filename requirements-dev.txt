@@ -1,0 +1,5 @@
+# Tests, linting and Jupyter for the notebook
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6
+jupyterlab>=4.0

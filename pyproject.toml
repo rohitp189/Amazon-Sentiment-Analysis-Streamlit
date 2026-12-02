@@ -1,0 +1,22 @@
+[project]
+name = "amazon-sentiment-analysis"
+version = "2.0.0"
+description = "Sentiment, aspect and review-authenticity analysis of Amazon product reviews"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*" = ["E402", "E501"]

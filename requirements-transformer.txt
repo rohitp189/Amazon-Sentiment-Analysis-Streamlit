@@ -1,0 +1,4 @@
+# Optional: pretrained BERT sentiment engine (large download, ~2 GB with PyTorch)
+-r requirements.txt
+torch>=2.2
+transformers>=4.40
